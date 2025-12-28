@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: black;
+}
+
+/* Hide desktop */
+@media (min-width: 768px) {
+  body::before {
+    content: "Open on mobile view only";
+    color: white;
+    display: block;
+    text-align: center;
+    margin-top: 50px;
+  }
+}

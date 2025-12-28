@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "image": "https://picsum.photos/400/700?1"
+  },
+  {
+    "id": 2,
+    "image": "https://picsum.photos/400/700?2"
+  },
+  {
+    "id": 3,
+    "image": "https://picsum.photos/400/700?3"
+  }
+]
